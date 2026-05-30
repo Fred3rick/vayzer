@@ -60,51 +60,51 @@ Salva `analisi_video_enhanced.py` in una cartella a tua scelta.
 
 **Analisi semplice:**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI"
+python analisi_video_enhanced.py -d "D:\Supergirl"
 ```
 
 **Con 4 thread paralleli (più veloce):**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -t 4
+python analisi_video_enhanced.py -d "D:\Supergirl" -t 4
 ```
 
 **Output verbose (mostra ogni file in tempo reale):**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -v
+python analisi_video_enhanced.py -d "D:\Supergirl" -v
 ```
 
 **Specifica cartella output personalizzata:**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -o "C:\Report"
+python analisi_video_enhanced.py -d "D:\Supergirl" -o "C:\Report"
 ```
 
 ### Formati Report
 
 **Solo report TXT:**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -f txt
+python analisi_video_enhanced.py -d "D:\Supergirl" -f txt
 ```
 
 **Report HTML + JSON:**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -f html,json
+python analisi_video_enhanced.py -d "D:\Supergirl" -f html,json
 ```
 
 **Tutti i formati:**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -f txt,html,json
+python analisi_video_enhanced.py -d "D:\Supergirl" -f txt,html,json
 ```
 
 ### Combinazioni Avanzate
 
 **Analisi veloce con report completo:**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -t 8 -f txt,html,json
+python analisi_video_enhanced.py -d "D:\Supergirl" -t 8 -f txt,html,json
 ```
 
 **Analisi dettagliata per debugging:**
 ```bash
-python analisi_video_enhanced.py -d "D:\HERCAI" -v -f txt,html
+python analisi_video_enhanced.py -d "D:\Supergirl" -v -f txt,html
 ```
 
 ## 📊 Report Generati
